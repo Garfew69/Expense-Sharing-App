@@ -1,0 +1,72 @@
+# ================================
+# Flutter / Dart / Pub
+# ================================
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Android Studio / IntelliJ
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Xcode
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+**/DerivedData/
+**/Pods/
+
+# Misc
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# VS Code
+.vscode/
+
+# Obfuscation / Symbolication
+app.*.symbols
+app.*.map.json
+
+# Android build outputs
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# iOS build outputs
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/ServiceDefinitions.json
+ios/Runner/GeneratedPluginRegistrant.*
+
+# ================================
+# Supabase / Env secrets
+# ================================
+.env
+.env.*
+.env.local
+.env.development
+.env.production
+.env.staging
+
+# ================================
+# Firebase / Google services 
+# ================================
+google-services.json
+GoogleService-Info.plist
