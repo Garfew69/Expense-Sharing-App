@@ -1,4 +1,4 @@
-# Expense Sharing App — Full (Flutter + Supabase)
+# Expense Sharing App  (Flutter + Supabase)
 
 ## Setup
 1. Create Supabase project → copy Project URL + anon key.
